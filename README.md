@@ -4,8 +4,6 @@ I build AI assistants, then find out where they break.
 
 [Portfolio](https://portfolio.andres-rubio.workers.dev/en/) · [LinkedIn](https://www.linkedin.com/in/andres-ia/)
 
-<img src="./lab-wave.svg" width="144" height="14" alt="" />
-
 ## From the lab
 
 **How many agents does it take to book an appointment?**  
