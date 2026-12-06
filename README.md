@@ -1,17 +1,12 @@
-<img src="./github-cover.png" alt="A series of shrinking arrows descends a red paper wave into a valley." width="100%" />
-
 # Andrés Rubio Ramos
 
-**Applied AI Engineer · Computer Engineering & Mathematics**
-
-I build conversational and voice assistants, and develop tools to evaluate retrieval, answer quality, latency, and cost in production.
+I build voice and conversational AI systems and evaluate how they perform in production.
 
 [Portfolio](https://portfolio.andres-rubio.workers.dev/en/) · [LinkedIn](https://www.linkedin.com/in/andres-ia/)
 
-## Selected projects
+## Start here
 
-- **[CitaLab](https://github.com/Andros5/citalab)** — Research prototype for scheduling healthcare appointments with synthetic data. My master’s thesis compares three agent architectures across 276 simulated conversations.
-- **[Industrial Voice RAG Assistant](https://github.com/Andros5/Asistente-voz-RAG-industrial_PLN)** — Voice interface for asking technical questions about industrial documentation.
-- **[Rubato](https://github.com/Andros5/rubato)** — Admission-control simulator for AI workloads sharing a quota. Compare which work runs immediately and which waits.
-- **[ReproLab](https://github.com/Andros5/reprolab)** — Record, replay, and minimize failures in agents and automations.
-- **[Formal Concept Analysis for Explainable AI](https://github.com/Andros5/TFG-AndresRubio)** — Undergraduate thesis on extracting interpretable rules from tabular data.
+- **[CitaLab](https://github.com/Andros5/citalab)**: I compared three architectures for appointment-scheduling assistants across 276 simulated conversations in my master's thesis.
+- **[Industrial Voice RAG Assistant](https://github.com/Andros5/Asistente-voz-RAG-industrial_PLN)**: A hands-free assistant that finds answers in technical manuals and links them to their sources.
+
+More: [Rubato](https://github.com/Andros5/rubato) · [ReproLab](https://github.com/Andros5/reprolab) · [Formal Concept Analysis for Explainable AI](https://github.com/Andros5/TFG-AndresRubio)
