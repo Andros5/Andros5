@@ -1,4 +1,4 @@
-<img src="./cover.png" alt="Red paper waves with a gradient-descent path. Andrés Rubio Ramos, Applied AI Engineering." width="100%" />
+<img src="./github-cover.png" alt="A series of shrinking arrows descends a red paper wave into a valley." width="100%" />
 
 # Andrés Rubio Ramos
 
