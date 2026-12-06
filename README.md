@@ -1,6 +1,8 @@
 # <img src="./ar-ai.webp" width="48" alt="" /> Andrés Rubio Ramos
 
-I build AI assistants, then find out where they break.
+I'm an applied AI engineer with a background in computer engineering and mathematics. I build conversational and voice assistants and develop tools to evaluate them in production.
+
+I like tracing why an answer went wrong: did we retrieve the wrong source, or did the model misread it? I use what I learn to improve search and compare models before deploying changes.
 
 [Portfolio](https://portfolio.andres-rubio.workers.dev/en/) · [LinkedIn](https://www.linkedin.com/in/andres-ia/)
 
